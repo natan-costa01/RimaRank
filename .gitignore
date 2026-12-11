@@ -1,0 +1,38 @@
+
+# Power BI - Arquivos locais e cache
+**/.pbi/localSettings.json
+**/.pbi/cache.abf
+**/.pbi/editorSettings.json
+**/.pbi/unappliedChanges.json
+
+# Servidores MCP
+MCP_Server/
+MCPServers/
+node_modules/
+
+# Configuracoes locais e credenciais
+mcp_config.json
+.env
+.env.*
+!.env.example
+
+# Backups e checkpoints
+**/checkpoints/
+**/.checkpoints/
+**/backups/
+*.bak
+*.backup
+
+# Arquivos temporarios
+*.tmp
+*.log
+~$*
+
+# Configuracoes de IDE
+.vscode/
+.idea/
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
+desktop.ini
